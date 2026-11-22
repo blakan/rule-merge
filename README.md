@@ -1,5 +1,5 @@
 ## Fixed URLs
-更新于北京时间 2026年11月16日04时14分44秒
+更新于北京时间 2026年11月23日04时57分57秒
 - Proxy.txt: https://blakan.github.io/rule-merge/Proxy.txt
 - Direct.txt: https://blakan.github.io/rule-merge/Direct.txt
 - Reject.txt: https://blakan.github.io/rule-merge/Reject.txt

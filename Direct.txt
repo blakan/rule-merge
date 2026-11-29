@@ -125597,6 +125597,7 @@ payload:
   - 'dota2.wmsj.cn'
   - 'dl.steam.clngaa.com'
   - 'dl.steam.ksyna.com'
+  - 'gstore.val.manlaxy.com'
   - 'st.dl.bscstorage.net'
   - 'st.dl.eccdnx.com'
   - 'steampipe.steamcontent.tnkjmec.com'
